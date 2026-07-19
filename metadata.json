@@ -1,0 +1,6 @@
+{
+  "name": "Famous Star Academy",
+  "description": "Official website for Famous Star Academy, Itahari, Sunsari, Nepal. Offering IELTS, PTE, Korean, Japanese, Computer Training, and Academic Coaching.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
